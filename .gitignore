@@ -1,0 +1,11 @@
+*.pem
+*.key
+*.pfx
+*.p12
+.env
+.env.*
+*.tfstate
+*.tfstate.*
+*.tfvars
+.ssh/
+credentials.json
