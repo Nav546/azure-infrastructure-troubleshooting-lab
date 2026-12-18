@@ -108,7 +108,6 @@ necessarily mean an accessible application.
 - Application troubleshooting: Completed
 - Network troubleshooting: Completed
 - Diagnostic script testing: Completed
-- Resource cleanup: Pending
 
 ## Author
 
